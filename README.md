@@ -1,4 +1,4 @@
-# Son to Son 웹사이트
+# son by son 웹사이트
 
 정적 웹사이트예요. 서버 없이 GitHub Pages에 올리면 바로 돌아가요.
 
